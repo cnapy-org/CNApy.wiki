@@ -1,10 +1,10 @@
 https://github.com/ARB-Lab/CNApy/wiki/CNApy-User-Manual[CNApy User Manual]
 
-https://github.com/ARB-Lab/CNApy/wiki/Manual/Installation[Installation]
+https://github.com/ARB-Lab/CNApy/wiki/Installation[Installation]
 
-https://github.com/ARB-Lab/CNApy/wiki/Manual/Overview[UI Overview]
+https://github.com/ARB-Lab/CNApy/wiki/Overview[UI Overview]
 
-https://github.com/ARB-Lab/CNApy/wiki/Manual/Create-a-new-project[Create a new project]
+https://github.com/ARB-Lab/CNApy/wiki/Create-a-new-project[Create a new project]
 
 https://github.com/ARB-Lab/CNApy/wiki/Analysing-a-metabolic-model[Analysing a metabolic model]
 
