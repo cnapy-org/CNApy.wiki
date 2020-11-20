@@ -3,7 +3,7 @@ CNApy is an integrated environment for the modelling and analysis of metabolic n
 
 CNApy is developed in the group https://www.mpi-magdeburg.mpg.de/arb[*Analysis and Redesign of Biological Networks*] at the Magdeburg Max Planck Institute.
 
-CNApy is available at https://github.com/ARB-Lab/CNApy under the Apache-2.0 License.
+CNApy is available at https://github.com/ARB-Lab/CNApy under the https://github.com/ARB-Lab/CNApy/blob/master/LICENSE[Apache-2.0 License].
 
 We appreciate any comments or suggestions for improvements and we are greatly interested in your feedback which you can give at our https://groups.google.com/forum/#!forum/cellnetanalyzer-user-forum[User Forum].
 
