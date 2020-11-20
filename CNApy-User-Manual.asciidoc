@@ -15,23 +15,6 @@ Table of Contents
 
 - https://github.com/ARB-Lab/CNApy/wiki/Manual/Installation[Installation]
 - https://github.com/ARB-Lab/CNApy/wiki/Manual/Overview[CNApy Overview]
-- https://github.com/ARB-Lab/CNApy/wiki/Manual/CreateANewProject[CNApy Overview]
-
-== Analysing a metabolic model
-
-- FBA, pFBA, FVA
-- Elementary modes
-- Minimal cut sets
-- Yield optimization
-- Phaseplane plot
-- Clipboard calculator
-
-== Programming CNApy
-
-- accessing the COBRApy Model
-- accessing scenario and computed values
-- accessing the CNApy UI
-
-
-
-
+- https://github.com/ARB-Lab/CNApy/wiki/Manual/Create-a-new-project[Create a new project]
+- https://github.com/ARB-Lab/CNApy/wiki/Analysing-a-metabolic-model[Analysing a metabolic model]
+- https://github.com/ARB-Lab/CNApy/wiki/Programming-CNApy[Programming CNApy]
