@@ -17,17 +17,11 @@ For feature requests and bug reports please use our https://github.com/ARB-Lab/C
 
 Thank you for using CNApy!
 
-== Installation
+Table of Contents
 
-== CNApy Overview
-
-== Creating a project
-
-- Import SBML model
-- Create Map
-- Import Background
-- Place reaction boxes
-
+- https://github.com/ARB-Lab/CNApy/wiki/Manual/Installation[Installation]
+- https://github.com/ARB-Lab/CNApy/wiki/Manual/Overview[CNApy Overview]
+- https://github.com/ARB-Lab/CNApy/wiki/Manual/CreateANewProject[CNApy Overview]
 
 == Analysing a metabolic model
 
