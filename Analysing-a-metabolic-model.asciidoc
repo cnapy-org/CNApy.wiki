@@ -1,0 +1,6 @@
+- FBA, pFBA, FVA
+- Elementary modes
+- Minimal cut sets
+- Yield optimization
+- Phaseplane plot
+- Clipboard calculator
