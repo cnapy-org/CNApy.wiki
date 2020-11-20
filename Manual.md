@@ -1,1 +1,0 @@
-# CNApy User Manual

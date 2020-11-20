@@ -1,0 +1,49 @@
+= CNApy User Manual
+CNApy v1.0, 2020-11-20
+Sven Thiele <sthiele78.gmali.com>
+:toc:
+
+
+This is the user manual of CNApy. 
+CNApy is an integrated environment for the modelling and analysis of metabolic networks on the basis of topological, stoichiometric, qualitative (logical) and semi-quantitative approaches.
+
+CNApy is developed in the group https://www.mpi-magdeburg.mpg.de/arb[*Analysis and Redesign of Biological Networks*] at the Magdeburg Max Planck Institute.
+
+CNApy is available at https://github.com/ARB-Lab/CNApy under the Apache-2.0 License.
+
+We appreciate any comments or suggestions for improvements and we are greatly interested in your feedback which you can give at our https://groups.google.com/forum/#!forum/cellnetanalyzer-user-forum[User Forum].
+
+For feature requests and bug reports please use our https://github.com/ARB-Lab/CNApy/issues[Issue tracker]
+
+Thank you for using CNApy!
+
+== Installation
+
+== CNApy Overview
+
+== Creating a project
+
+- Import SBML model
+- Create Map
+- Import Background
+- Place reaction boxes
+
+
+== Analysing a metabolic model
+
+- FBA, pFBA, FVA
+- Elementary modes
+- Minimal cut sets
+- Yield optimization
+- Phaseplane plot
+- Clipboard calculator
+
+== Programming CNApy
+
+- accessing the COBRApy Model
+- accessing scenario and computed values
+- accessing the CNApy UI
+
+
+
+
