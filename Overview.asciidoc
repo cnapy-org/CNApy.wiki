@@ -6,7 +6,11 @@ When we start CNApy for the first time we are greeted with a window like this.
 
 image::images/cnapy-start.png[CNApy at first start]
 
-This is an empty project on the right hand side we see the lists of reactions and metabolites and they are empty.
+This is an empty project on the right hand side we see the empty lists of reactions and metabolites.
+From here you can create a new projects by importing SBML models, editing the reactions and adding graphical maps. 
+We can also load one of the projects included in our git repository.
 
+Lets go `Project` in our menubar and open the `ECC2comp.cna` project.
 
 image::images/cnapy-normal.png[CNApy with an open Project]
+In this picture we see the `ECC2comp` project. On the right hand side we see the populated reaction and metabolite lists with their corresponding details and color code the current value.
