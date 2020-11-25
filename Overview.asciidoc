@@ -14,3 +14,13 @@ Lets go to `Project` in our menubar and open the `ECC2comp.cna` project.
 
 image::images/cnapy-normal-anno.png[CNApy with an open Project]
 In this picture we see the `ECC2comp` project. On the right hand side we see the populated reaction and metabolite lists with their corresponding details and color code the current value.
+
+
+== The menu bar
+image::images/cnapy-menu-project.png[Project menu]
+image::images/cnapy-menu-scenario.png[Scenario menu]
+image::images/cnapy-menu-clipboard.png[Clipboard menu]
+image::images/cnapy-menu-map.png[Map menu]
+image::images/cnapy-menu-analysis.png[Analysis menu]
+image::images/cnapy-menu-help.png[Help menu]
+
