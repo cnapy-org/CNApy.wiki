@@ -1,5 +1,12 @@
 == CNApy Overview
 
-image::images/cnapy-start.png[cnapy logo]
+This section gives an introduction to the CNApy UI and its components and functions.
 
-image::images/cnapy-normal.png[cnapy logo]
+When we start CNApy for the first time we are greeted with a window like this.
+
+image::images/cnapy-start.png[CNApy at first start]
+
+This is an empty project on the right hand side we see the lists of reactions and metabolites and they are empty.
+
+
+image::images/cnapy-normal.png[CNApy with an open Project]
