@@ -10,7 +10,7 @@ This is an empty project on the right hand side we see the empty lists of reacti
 From here you can create a new projects by importing SBML models, editing the reactions and adding graphical maps. 
 We can also load one of the projects included in our git repository.
 
-Lets go `Project` in our menubar and open the `ECC2comp.cna` project.
+Lets go to `Project` in our menubar and open the `ECC2comp.cna` project.
 
-image::images/cnapy-normal.png[CNApy with an open Project]
+image::images/cnapy-normal-anno.png[CNApy with an open Project]
 In this picture we see the `ECC2comp` project. On the right hand side we see the populated reaction and metabolite lists with their corresponding details and color code the current value.
