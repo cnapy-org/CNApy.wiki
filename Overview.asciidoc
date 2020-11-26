@@ -1,4 +1,4 @@
-== CNApy Overview
+== CNApy UI Overview
 
 This section gives an introduction to the CNApy UI and its components and functions.
 
@@ -7,20 +7,36 @@ When we start CNApy for the first time we are greeted with a window like this.
 image::images/cnapy-start.png[CNApy at first start]
 
 This is an empty project on the right hand side we see the empty lists of reactions and metabolites.
-From here you can create a new projects by importing SBML models, editing the reactions and adding graphical maps. 
+On the left we see the embedded Jupyter Console where we can interact programatical with the model and UI.
+We can create a new project by importing SBML models, editing the reactions and adding graphical maps. 
 We can also load one of the projects included in our git repository.
 
 Lets go to `Project` in our menubar and open the `ECC2comp.cna` project.
 
 image::images/cnapy-normal-anno.png[CNApy with an open Project]
-In this picture we see the `ECC2comp` project. On the right hand side we see the populated reaction and metabolite lists with their corresponding details and color code the current value.
+In this picture we see the `ECC2comp` project. On the right hand side (1) we see now the populated reactions and metabolites lists with the color coded current values and corresponding details for the selected reaction/metabolite.
+The reactions list contains buttons that lets us add/delete reactions to/from the model.
+The console (2) shows now the output of some computations, and above the console we have a map view (3) with a graphical represenation of our network.
+On top (4) we have the menu bar which gives us access to the various functionalities of CNApy and a Toolbar for quick access to often used functions.
 
+We can add new maps via the `Add new map` button, and drag reactions from the reaction list onto the desired position on the map.
 
-== The menu bar
+=== The menu bar
+
 image::images/cnapy-menu-project.png[Project menu]
 image::images/cnapy-menu-scenario.png[Scenario menu]
 image::images/cnapy-menu-clipboard.png[Clipboard menu]
 image::images/cnapy-menu-map.png[Map menu]
 image::images/cnapy-menu-analysis.png[Analysis menu]
 image::images/cnapy-menu-help.png[Help menu]
+
+=== The clipboard calculator
+
+=== The phase plane analysis dialog
+
+=== The elementary modes dialog
+
+=== The minimal cut set dialog
+
+=== The yield optimization dialog
 

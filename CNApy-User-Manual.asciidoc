@@ -1,5 +1,22 @@
 This is the user manual of CNApy. 
-CNApy is an integrated environment for the modelling and analysis of metabolic networks on the basis of topological, stoichiometric, qualitative (logical) and semi-quantitative approaches.
+CNApy is a graphical interface for the modelling and analysis of metabolic networks on the basis of topological, stoichiometric, qualitative (logical) and semi-quantitative approaches.
+It allows 
+
+- the import/export from SBML models
+- creating COBRApy/CNA models 
+- linking a graphical representation to the model data
+- and saving everything as a CNApy `*.cna` project
+
+The CNApy UI gives access to functions from CNA and COBRApy and visualizes the results.
+In particular:
+
+- Flux balance analysis
+- Parsimonious flux balance analysis
+- Flux variability analysis
+- Minimal cut sets
+- Elementary modes
+- Phase plane analysis
+- Yield optimization
 
 CNApy is developed in the group https://www.mpi-magdeburg.mpg.de/arb[*Analysis and Redesign of Biological Networks*] at the Magdeburg Max Planck Institute.
 
